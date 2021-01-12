@@ -3,24 +3,23 @@
 This file is an in-depth explaination to my program and is true to versions: 
 **V1.2, V1.3, and above**
 
-# TABLE OF CONTENTS 
-- [GoGoDownloader](#gogodownloader)
-- [1.) Features:](#1-features)
-  * [1.1 Search:](#11-search)
-  * [1.2 Gogoanime homepage Search:](#12-gogoanime-homepage-search)
-  * [1.3 Genre Search:](#13-genre-search)
-  * [1.4 Select anime:](#14-select-anime)
-  * [1.5 >n Command:](#15--n-command)
-  * [1.6 Page selection:](#16-page-selection)
-  * [1.7 Bulk Downloader:](#17-bulk-downloader)
-  * [1.8 Why Aria2:](#18-why-aria2)
+# TABLE OF CONTENTS
+- [1.) Features](#1-features)
+  * [1.1 Search](#11-search)
+  * [1.2 Gogoanime homepage Search](#12-gogoanime-homepage-search)
+  * [1.3 Genre Search](#13-genre-search)
+  * [1.4 Select anime](#14-select-anime)
+  * [1.5 >n Command](#15--n-command)
+  * [1.6 Page selection](#16-page-selection)
+  * [1.7 Bulk Downloader](#17-bulk-downloader)
+  * [1.8 Why Aria2](#18-why-aria2)
 - [2.) options.ini](#2-optionsini)
   * [2.1 Global](#21-global)
   * [2.2 Video](#22-video)
   * [2.3 Network](#23-network)
 
 **Sections**
-- [1.) Features:](#1-features)
+- [1.) Features](#1-features)
 - [2.) options.ini](#2-optionsini)
 
 # 1. Features:
