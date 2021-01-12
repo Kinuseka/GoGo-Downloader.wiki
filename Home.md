@@ -5,43 +5,41 @@ This file is an in-depth explaination to my program and is true to versions:
 
 # TABLE OF CONTENTS 
 - [GoGoDownloader](#gogodownloader)
-- [1.) Features:](#1--features-)
-  * [1.1 Search:](#11-search-)
-  * [1.2 Gogoanime homepage Search:](#12-gogoanime-homepage-search-)
-  * [1.3 Genre Search:](#13-genre-search-)
-  * [1.4 Select anime:](#14-select-anime-)
-  * [1.5 ">n" Command:](#15---n--command-)
-  * [1.6 Page selection:](#16-page-selection-)
-  * [1.7 Bulk Downloader:](#17-bulk-downloader-)
-  * [1.8 Why Aria2:](#18-why-aria2-)
-- [2.) options.ini](#2--optionsini)
+- [1.) Features:](#1-features)
+  * [1.1 Search:](#11-search)
+  * [1.2 Gogoanime homepage Search:](#12-gogoanime-homepage-search)
+  * [1.3 Genre Search:](#13-genre-search)
+  * [1.4 Select anime:](#14-select-anime)
+  * [1.5 >n Command:](#15--n-command)
+  * [1.6 Page selection:](#16-page-selection)
+  * [1.7 Bulk Downloader:](#17-bulk-downloader)
+  * [1.8 Why Aria2:](#18-why-aria2)
+- [2.) options.ini](#2-optionsini)
   * [2.1 Global](#21-global)
   * [2.2 Video](#22-video)
-  * [disabling will disable the quality search feature and return to pre v1.1 way of downloading](#disabling-will-disable-the-quality-search-feature-and-return-to-pre-v11-way-of-downloading)
-  * [Will choose the quality if available](#will-choose-the-quality-if-available)
   * [2.3 Network](#23-network)
 
 **Sections**
-- [1.) Features:](#1--features-)
-- [2.) options.ini](#2--optionsini)
+- [1.) Features:](#1-features)
+- [2.) options.ini](#2-optionsini)
 
-# 1.) Features:
+# 1. Features:
 
 **Contents**
 
 ----Main Menu---
-  * [1.1 Search:](#11-search-)
-  * [1.2 Gogoanime homepage Search:](#12-gogoanime-homepage-search-)
-  * [1.3 Genre Search:](#13-genre-search-)
+  * [1.1 Search:](#11-search)
+  * [1.2 Gogoanime homepage Search:](#12-gogoanime-homepage-search)
+  * [1.3 Genre Search:](#13-genre-search)
 
 ---Anime Selection---
-  * [1.4 Select anime:](#14-select-anime-)
-  * [1.5 ">n" Command:](#15---n--command-)
-  * [1.6 Page selection:](#16-page-selection-)
+  * [1.4 Select anime:](#14-select-anime)
+  * [1.5 >n Command:](#15--n-command)
+  * [1.6 Page selection:](#16-page-selection)
 
 ----Downloader----
-  * [1.7 Bulk Downloader:](#17-bulk-downloader-)
-  * [1.8 Why Aria2:](#18-why-aria2-)
+  * [1.7 Bulk Downloader:](#17-bulk-downloader)
+  * [1.8 Why Aria2:](#18-why-aria2)
 
 
 ## 1.1 Search:
@@ -75,7 +73,7 @@ After searching from either title, homepage or genre you are greeted with a list
 To select an anime you simply type the number the title is associated with.
 
 
-## 1.5 ">n" Command:
+## 1.5 >n Command:
 Every page there is atleast ≤20 anime titles or shown
 
 The program shows 5 list in initial but typing and entering the command:
@@ -144,12 +142,13 @@ Because Aria2 is significantly user friendly than the other downloaders.
 
 --------------------------------------
 
-# 2.) options.ini 
+# 2. options.ini 
 
 **Contents**
-* 2.1 - Global
-* 2.2 - Video
-* 2.3 - Network
+* [2.1 Global](#21-global)
+* [2.2 Video](#22-video)
+* [2.3 Network](#23-network)
+
 
 
 ## 2.1 Global
@@ -163,11 +162,13 @@ Do not remove that section as it may cause errors in the code.
 ## 2.2 Video
 `enable = on/off`
 
-disabling will disable the quality search feature and return to pre v1.1 way of downloading
+disabling will disable the quality search feature and return to pre v1.1 way of downloading 
+
 --------------------------------------
 `quality = best, 1080p, 720p, 480p, 360p`
 
 Will choose the quality if available
+
 --------------------------------------
 
 `selection = auto/manual`
