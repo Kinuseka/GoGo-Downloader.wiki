@@ -188,7 +188,7 @@ Be wary that auto is still experimental and may cause errors on newer released a
 
 gogoanime.so apparently is **blocked** to many countries.
 
-So this feature is added to add some compability to countries that have blocked gogoanime
+So this feature is added to add some compability to countries that have blocked gogoanime.so
 
 gogoanime.vc may support countries like India, but if both **so** or **vc** domains is still blocked open an issue
 
