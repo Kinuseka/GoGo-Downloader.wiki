@@ -1,6 +1,6 @@
 # GoGoDownloader
 
-This file is an in-depth explaination to my program and is true to versions: 
+This file is an in-depth explaination to the program and is true to versions: 
 **V1.2, V1.3, and above**
 
 # TABLE OF CONTENTS
