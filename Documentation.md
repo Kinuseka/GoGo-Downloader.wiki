@@ -73,7 +73,7 @@ To select an anime you simply type the number the title is associated with.
 
 
 ## 1.5 >n Command:
-Every page there is atleast ≤20 anime titles or shown
+Every page there is atleast ≤20 anime titles shown
 
 The program shows 5 list in initial but typing and entering the command:
 
@@ -93,6 +93,7 @@ to show the previous page
 and should show the titles of that list
 
 in the upper section of the list there is 
+
 ``Page: 1/5``
 
 or to put it simply
@@ -104,7 +105,7 @@ Due to the nature of gogoanime the Page Limit may increase as you grow closer to
 ------------------------------------
 
 ## 1.7 Bulk Downloader:
-After selecting an anime from a genre/title searching the bulk downloader will show the amount of episodes you can download 
+After selecting an anime from a >h or title searching the bulk downloader will show the amount of episodes you can download 
 example:
 
 ```
@@ -113,7 +114,7 @@ Found 13 episodes in total!
 ---------------------------
 ```
 
-**Inputs**
+**Inputs:**
 
 ``Start from episode:`` Which episode to start downloading from
 
