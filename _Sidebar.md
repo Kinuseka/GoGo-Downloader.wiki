@@ -3,7 +3,7 @@
   * [1.2 Gogoanime homepage Search](#12-gogoanime-homepage-search)
   * [1.3 Genre Search](#13-genre-search)
   * [1.4 Select anime](#14-select-anime)
-  * [1.5 >n Command](#15--n-command)
+  * [1.5 >n Command](#section15)
   * [1.6 Page selection](#16-page-selection)
   * [1.7 Bulk Downloader](#17-bulk-downloader)
   * [1.8 Why Aria2](#18-why-aria2)
